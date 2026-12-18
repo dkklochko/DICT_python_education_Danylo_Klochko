@@ -1,1 +1,1 @@
-# DICT_python_education_Danylo_Klochko
+Клочко Данило 518 Галина Анатоліївна Проскура
